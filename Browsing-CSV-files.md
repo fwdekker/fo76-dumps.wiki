@@ -1,0 +1,21 @@
+CSV files are exactly like simple spreadsheets in that they contain rows and columns, with each row describing an entry and each column describing a property. This page details a number of ways in which CSV files can be browsed.
+
+## Text editor
+By far the simplest way is to use a text editor such as Microsoft Notepad, [Notepad++](https://notepad-plus-plus.org/), or [Sublime Text](https://www.sublimetext.com/). The last of these three is known for being able to handle large files very well. Programs such as [Microsoft Word](https://products.office.com/word) and [OpenOffice Writer](https://openoffice.org/) work as well, but will be very slow when working with larger files.
+
+The major drawback of this approach is that it is not possible to sort or filter entries.
+
+## Spreadsheet editor
+<a href="https://user-images.githubusercontent.com/13442533/51598364-a7a9e800-1efd-11e9-9244-69b7bf578320.PNG">
+<img src="https://user-images.githubusercontent.com/13442533/51598364-a7a9e800-1efd-11e9-9244-69b7bf578320.PNG" width="300" align="right"></a>
+
+Another approach is to use a spreadsheet editor such as [Microsoft Excel](https://office.microsoft.com/en-us/excel) or [OpenOffice Calc](https://www.openoffice.org/). When a CSV is opened using a spreadsheet editor, the program will open an import dialog asking for a number of settings. The CSVs in this repository use a comma (`,`) as its separator, and the quotation marks (`"`) as text delimiters. Whether you include the first row with the column names is up to you.
+
+After importing the CSV, you can apply filters to the data. On more information on how to do this, check [here for Microsoft Office](https://support.office.com/en-us/article/Filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e) or [here for OpenOffice Calc](https://wiki.openoffice.org/wiki/Documentation/OOo3_User_Guides/Calc_Guide/Filters).
+
+## Relational database
+A third option is to use a relational database such as [MySQL](https://www.mysql.com/), [PostgreSQL](https://postgresql.org/), or [SQLite](https://sqlite.org/). Relational databases have the advantage that they are very quick at searching through large files, and allow you to perform advanced queries if you know [how to write them](https://www.w3schools.com/sql/).
+
+By far the easiest option is to use the [SQLite Browser](https://sqlitebrowser.org/), a user interface for relational databases which does not require any advanced setup or knowledge of databases. The [latest release of the Fallout 76 dumps](https://github.com/FWDekker/fo76-dumps/releases/latest) always has a `.db` file attached which can be opened by SQLite. Check the [SQLite Browser wiki](https://github.com/sqlitebrowser/sqlitebrowser/wiki) for more information on how to use the program.
+
+As with opening a CSV with a spreadsheet editor, there are several options when importing the file. Again, this repository uses commas (`,`) to separate values and quotation marks (`"`) as text delimiters. This time around, it is important that you indicate that the first row contains headers, as the column names will be treated as if they were regular values otherwise.
