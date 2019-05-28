@@ -1,7 +1,7 @@
 * [Home](Home)
-* Dump files
+* Dumps
   * [Browsing CSV files](Browsing-CSV-files)
   * [Versioning scheme](Versioning-scheme)
-* Dump scripts
+* Scripts
   * [Creating dumps](Creating-dumps)
   * [Code style](Code-style)
