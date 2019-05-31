@@ -24,6 +24,7 @@ The scripts used to generate the dumps are written in [a special form of Object 
 ## Statements
 * Never place multiple statements on one line.
 * Declare a function or procedure's first variable on the same line as the `var`.
+* Do not place unnecessary parentheses around conditions.
 * Always use compound statements for `if`, `for`, `while`, `repeats`, `case`, and `try`.
 * Use a semicolon for the last statement in a compound statement.
 * Place the `begin` keyword on the same line as the condition.
