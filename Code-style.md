@@ -18,7 +18,7 @@ The scripts used to generate the dumps are written in [a special form of Object 
   * This includes `Integer`, `String`, and `Boolean`.
 * Functions and procedures should be in dromedary case.
 * Variables and parameters should be in dromedary case.
-* Keywords (e.g. `result`, `break`, `and`, `true`) should be in lowercase.
+* Keywords (e.g. `result`, `break`, `and`, `true`, `false`) should be in lowercase.
   * The only exception is `NULL`, which should be in uppercase.
 
 ## Statements
@@ -29,3 +29,7 @@ The scripts used to generate the dumps are written in [a special form of Object 
 * Use a semicolon for the last statement in a compound statement.
 * Place the `begin` keyword on the same line as the condition.
 * Place the `else` on the same line as the preceding `if`'s `end`.
+
+## Global variables
+* Avoid using global variables.
+* Global variables that should not be accessed by other units should be prefixed with the unit's name and an underscore.
