@@ -1,4 +1,4 @@
-While simply applying the scripts to the right records will achieve dumps _equivalent_ to those found in this repository, there is a reproducible procedure that may be followed to recreate the dumps.
+This page details the standard procedure that is used to generate the dumps before they are attached to [the releases](https://github.com/FWDekker/fo76-dumps/releases).
 
 ## Requirements
 1. Install the latest version of [xEdit](https://tes5edit.github.io/).
@@ -29,4 +29,7 @@ If you want to run only a selection of dump scripts, follow the procedure below 
    If the script has created multiple files (ending in `.001`, `.002`, etc.), use a tool such as [HJ-Split](http://hjsplit.org/) to join the files.
 
 ## Run all scripts
-**// WIP //**
+To generate all dumps in one go, simply execute `ExportAll.fo76pas`.
+This will launch xEdit and run all dump scripts on all records.
+Select the plugins you want to apply the dump scripts to, and press `OK` to start the process.
+Once all scripts are done, the message `You can close this application now.` will show.
