@@ -32,4 +32,5 @@ If you want to run only a selection of dump scripts, follow the procedure below 
 To generate all dumps in one go, simply execute `ExportAll.fo76pas`.
 This will launch xEdit and run all dump scripts on all records.
 Select the plugins you want to apply the dump scripts to, and press `OK` to start the process.
-Once all scripts are done, the message `You can close this application now.` will show.
+A `dumps/` directory will be created in the same directory as `ExportAll.fo76pas`, and the dumps will be placed in the `dumps/` directory.
+Once all scripts are done, the message `You can close this application now.` will show, and you can close xEdit.
