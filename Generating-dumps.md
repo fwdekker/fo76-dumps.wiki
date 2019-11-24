@@ -7,6 +7,13 @@ This page details the standard procedure that is used to generate the dumps befo
    Copy the files inside the `Edit scripts` directory over to the `Edit scripts` directory created by xEdit in the _Fallout 76_ installation directory.  
    _Do not move the scripts into a subdirectory of `Edit scripts` because then xEdit will be unable to find some scripts._
 
+## Run all scripts
+To generate all dumps in one go, simply execute `ExportAll.fo76pas`.
+This will launch xEdit and run all dump scripts on all records.
+Select the plugins you want to apply the dump scripts to, and press `OK` to start the process.
+A `dumps/` directory will be created in the same directory as `ExportAll.fo76pas`, and the dumps will be placed in the `dumps/` directory.
+Once all scripts are done, the message `You can close this application now.` will show, and you can close xEdit.
+
 ## Run one script
 If you want to run only a selection of dump scripts, follow the procedure below for each script you want to run.
 
@@ -27,10 +34,3 @@ If you want to run only a selection of dump scripts, follow the procedure below 
 6. **Inspect the generated files**  
    Check the files in the `dumps/` directory in the root directory of _Fallout 76_.
    If the script has created multiple files (ending in `.001`, `.002`, etc.), use a tool such as [HJ-Split](http://hjsplit.org/) to join the files.
-
-## Run all scripts
-To generate all dumps in one go, simply execute `ExportAll.fo76pas`.
-This will launch xEdit and run all dump scripts on all records.
-Select the plugins you want to apply the dump scripts to, and press `OK` to start the process.
-A `dumps/` directory will be created in the same directory as `ExportAll.fo76pas`, and the dumps will be placed in the `dumps/` directory.
-Once all scripts are done, the message `You can close this application now.` will show, and you can close xEdit.
