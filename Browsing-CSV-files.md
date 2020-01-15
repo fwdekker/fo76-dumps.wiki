@@ -3,7 +3,7 @@ CSV files are exactly like simple spreadsheets in that they contain rows and col
 ## Text editor
 By far the simplest way is to use a text editor such as Microsoft Notepad, [Notepad++](https://notepad-plus-plus.org/), or [Sublime Text](https://www.sublimetext.com/). The last of these three is known for being able to handle large files very well. Programs such as [Microsoft Word](https://products.office.com/word) and [OpenOffice Writer](https://openoffice.org/) work as well, but will be very slow when working with larger files.
 
-The major drawback of this approach is that it is not possible to sort or filter entries.
+The major drawbacks of this approach are that it is not possible to sort or filter entries, and that rows containing large amounts of data cannot easily be browsed.
 
 ## Spreadsheet editor
 <a href="https://user-images.githubusercontent.com/13442533/51598364-a7a9e800-1efd-11e9-9244-69b7bf578320.PNG">
@@ -12,6 +12,8 @@ The major drawback of this approach is that it is not possible to sort or filter
 Another approach is to use a spreadsheet editor such as [Microsoft Excel](https://office.microsoft.com/en-us/excel) or [OpenOffice Calc](https://www.openoffice.org/). When a CSV is opened using a spreadsheet editor, the program will open an import dialog asking for a number of settings. The CSVs in this repository use a comma (`,`) as its separator, and the quotation marks (`"`) as text delimiters. Whether you include the first row with the column names is up to you.
 
 After importing the CSV, you can apply filters to the data. On more information on how to do this, check [here for Microsoft Office](https://support.office.com/en-us/article/Filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e) or [here for OpenOffice Calc](https://wiki.openoffice.org/wiki/Documentation/OOo3_User_Guides/Calc_Guide/Filters).
+
+A major drawback of this approach is that rows containing large amounts of data cannot easily be browsed.
 
 ## Relational database
 A third option is to use a relational database such as [MySQL](https://www.mysql.com/), [PostgreSQL](https://postgresql.org/), or [SQLite](https://sqlite.org/). Relational databases have the advantage that they are very quick at searching through large files, and allow you to perform advanced queries if you know [how to write them](https://www.w3schools.com/sql/).
