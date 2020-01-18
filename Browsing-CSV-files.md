@@ -12,9 +12,9 @@ The major drawbacks of this approach are that it is not possible to sort or filt
 <a href="https://user-images.githubusercontent.com/13442533/51598364-a7a9e800-1efd-11e9-9244-69b7bf578320.PNG">
 <img src="https://user-images.githubusercontent.com/13442533/51598364-a7a9e800-1efd-11e9-9244-69b7bf578320.PNG" width="300" align="right"></a>
 
-Another approach is to use a spreadsheet editor such as [Microsoft Excel](https://office.microsoft.com/en-us/excel) or [OpenOffice Calc](https://www.openoffice.org/). When a CSV is opened using a spreadsheet editor, the program will open an import dialog asking for a number of settings. The CSVs in this repository use a comma (`,`) as its separator, and the quotation marks (`"`) as text delimiters. Whether you include the first row with the column names is up to you.
+Another approach is to use a spreadsheet editor such as [Microsoft Excel](https://office.microsoft.com/en-us/excel) or [OpenOffice Calc](https://www.openoffice.org/). When a CSV is opened using a spreadsheet editor, the program will open an import dialog asking for a number of settings. The CSVs in this repository use a comma (`,`) as their separator, and the quotation marks (`"`) as text delimiters. Whether you include the first row with the column names is up to you.
 
-After importing the CSV, you can apply filters to the data. On more information on how to do this, check [here for Microsoft Office](https://support.office.com/en-us/article/Filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e) or [here for OpenOffice Calc](https://wiki.openoffice.org/wiki/Documentation/OOo3_User_Guides/Calc_Guide/Filters).
+After importing the CSV, you can apply filters to the data. For more information on how to do this, check [here for Microsoft Office](https://support.office.com/en-us/article/Filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e) or [here for OpenOffice Calc](https://wiki.openoffice.org/wiki/Documentation/OOo3_User_Guides/Calc_Guide/Filters).
 
 A major drawback of this approach is that rows containing large amounts of data cannot easily be browsed.
 
