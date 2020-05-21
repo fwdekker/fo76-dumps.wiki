@@ -14,23 +14,23 @@ Select the plugins you want to apply the dump scripts to, and press `OK` to star
 A `dumps/` directory will be created in the same directory as `ExportAll.fo76pas`, and the dumps will be placed in the `dumps/` directory.
 Once all scripts are done, the message `You can close this application now.` will show, and you can close xEdit.
 
-## Run one script
-If you want to run only a selection of dump scripts, follow the procedure below for each script you want to run.
+## Run a subset of scripts on all records
+To generate only a selection of scripts, edit the `ExportAll.fo76pas` file in your favorite text editor and remove all lines that are not relevant to the dumps you want to create.
+Save the file and follow the instructions above about running `ExportAll.fo76pas`.
 
-1. **Find the relevant records**  
+## Run one script on some records
+If you want to run a single dump script on a subset of records, follow the procedure below.
+
+1. **Select the relevant records**  
    Most scripts apply only to records with a particular signature.
-   For each plugin, xEdit lists the records with a given signature under the appropriate heading.
-   Expand the headers for the relevant records in each plugin.
-2. **Select the relevant records**  
-   Select the headers that correspond to the records expected by the script.
-   Hold `Ctrl` while clicking a header to add it to your current selection.
-3. **Apply the script**  
-   Right-click one of the headers that you have selected, click `Apply Script...`, select the desired script from the drop-down list, and press the `OK` button.
-4. **Let it run**  
+   For each plugin (`.esm`), xEdit lists the records with a given signature under the appropriate heading.
+   Hold `Ctrl` while clicking a record to add it to your current selection.
+2. **Apply the script**  
+   Right-click one of the records that you have selected, click `Apply Script...`, select the desired script from the drop-down list, and press the `OK` button.
+3. **Let it run**  
    Wait for the script to complete.
    A message will be displayed in the `Messages` tab on the right side of xEdit once the script has finished executing.
    Additionally, the title of the xEdit window will change back to `FO76Edit` after the script has finished executing.
-   Most scripts take a few minutes; `ExportTabularIDs.pas` takes a few hours.
-6. **Inspect the generated files**  
+   Most scripts take a few minutes; `ExportTabularIDs.pas` may take several hours.
+4. **Inspect the generated files**  
    Check the files in the `dumps/` directory in the root directory of _Fallout 76_.
-   If the script has created multiple files (ending in `.001`, `.002`, etc.), use a tool such as [HJ-Split](http://hjsplit.org/) to join the files.
