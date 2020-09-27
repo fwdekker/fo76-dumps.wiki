@@ -30,6 +30,9 @@ The scripts used to generate the dumps are written in [a special form of Object 
 * Place the `begin` keyword on the same line as the condition.
 * Place the `else` on the same line as the preceding `if`'s `end`.
 
+## Functions and procedures
+* Always add parentheses when invoking a statement, even if it takes no arguments.
+
 ## Global variables
 * Avoid using global variables.
 * Global variables that should not be accessed by other units should be prefixed with the unit's name and an underscore.
