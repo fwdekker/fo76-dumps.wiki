@@ -12,7 +12,7 @@ This page details the standard procedure that is used to generate the dumps befo
 To generate all dumps in one go, simply execute `ExportAll.fo76pas` from Windows Explorer to launch xEdit.
 Select the plugins you want to apply the dump scripts to, and press `OK` to start the process.
 After the indices have been generated or loaded, a prompt will appear allowing you to select which dump scripts to run.
-Note that you can right-click to deselect all dump scripts.
+Note that you can right-click to (de)select all dump scripts.
 After confirming your choice, a `dumps/` directory will be created in the same directory as `ExportAll.fo76pas`, and the dumps will be placed in the `dumps/` directory.
 Once all scripts are done, the message `You can close this application now.` will show, and you can close xEdit.
 
