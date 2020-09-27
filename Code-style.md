@@ -33,3 +33,8 @@ The scripts used to generate the dumps are written in [a special form of Object 
 ## Global variables
 * Avoid using global variables.
 * Global variables that should not be accessed by other units should be prefixed with the unit's name and an underscore.
+
+## Documentation
+* Each function/procedure must have a Javadoc-ish comment block above it.
+* Parameter descriptions should be aligned horizontally.
+* Parameter names and their descriptions should be separated by at least two spaces.
