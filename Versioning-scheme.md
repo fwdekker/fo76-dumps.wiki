@@ -5,6 +5,8 @@ Every [release](https://github.com/FWDekker/fo76-dumps/releases) carries two ver
 
 For example, [release v1.2.0-v1.1.4.3](https://github.com/FWDekker/fo76-dumps/releases/tag/v1.2.0-v1.1.4.3) used v1.2.0 of the scripts to generate dumps for v1.1.4.3 of the game.
 
+The special [zOverview release](https://github.com/FWDekker/fo76-dumps/releases/tag/zOverview) presents an overview of all dumps of all versions.
+
 ## How it's used
 Whenever the scripts are improved (for example to add a new type of dump or to fix a bug in the scripts) the dump code version is incremented and all dumps are regenerated for the same _Fallout 76_ version as the previous release.
 
