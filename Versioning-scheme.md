@@ -13,3 +13,8 @@ Whenever the scripts are improved (for example to add a new type of dump or to f
 Similarly, when a new version of _Fallout 76_ is released, the previous release's scripts are used to recreate all the dumps.
 
 Because only one of the two versions changes between each release, it is easy to see whether a change in the dumps was caused by an update in the scripts or by a change in the game.
+
+## Overview
+An overview of all releases is present in the description of the [overview release](https://github.com/FWDekker/fo76-dumps/releases/tag/zOverview).
+This overview should always be at the top of the list of releases, which is enforced by attaching it to the latest commit.
+Maintainers can move the tag to the latest commit by running `git tag -fa zOverview -m "zOverview"; git push -f --tags`.
