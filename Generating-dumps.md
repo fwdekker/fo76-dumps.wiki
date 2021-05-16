@@ -7,6 +7,17 @@ This page details the standard procedure that is used to generate the dumps befo
 2. Download the source code of [this repository's latest version](https://github.com/FWDekker/fo76-dumps/archive/latest).
    Copy the files inside the `Edit scripts` directory over to the `Edit scripts` directory created by xEdit in the _Fallout 76_ installation directory.  
    _Do not move the scripts into a subdirectory of `Edit scripts` because then xEdit will be unable to find some scripts._
+3. For automated post-processing of the exported data, the following are also required:
+    * Python 3.6 or newer.
+    * All Python packages listed in `requirements.txt` (optionally using a [venv](https://docs.python.org/3/library/venv.html)).
+    * [7zip](https://www.7-zip.org/) should be on the [PATH](https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows) as `7z.exe`. Alternatively, an absolute path can be inserted in the `export.py` script.
+    * The default action in Windows Explorer for `.fo76pas` should be to run the xEdit instance in the FO76 game folder. If dumps are to be created for the PTS version, then `.fo76ptspas` should open the xEdit instance in the FO76 PTS game folder.
+
+## Running the dump scripts for all records and perform post-processing
+1. Adjust the configuration in `export.py` to your needs.
+2. (Optional) Activate the venv in which the requirements are installed
+3. Run the export script as `python -m export` and follow the instructions.
+   Once xEdit is done, close xEdit and the post-processing will start.
 
 ## Running the dump scripts for all records
 To generate all dumps in one go, simply execute `ExportAll.fo76pas` from Windows Explorer to launch xEdit.
