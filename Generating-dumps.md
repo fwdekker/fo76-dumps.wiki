@@ -1,4 +1,4 @@
-This page details the standard procedure that is used to generate the dumps before they are attached to [the releases](https://github.com/FWDekker/fo76-dumps/releases).
+This page details the standard procedure that is used to generate the dumps before they are [released](https://github.com/FWDekker/fo76-dumps/releases).
 
 ## Requirements
 1. Install the latest version of [xEdit](https://tes5edit.github.io/).
