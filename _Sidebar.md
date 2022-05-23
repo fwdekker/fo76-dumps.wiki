@@ -6,5 +6,4 @@
   * [Versioning scheme](Versioning-scheme)
 * Scripts
   * [Generating dumps](Generating-dumps)
-  * [Multi‐file dumps](Multi‐file-dumps)
   * [Code style](Code-style)
