@@ -1,4 +1,4 @@
-CSV files are exactly like simple spreadsheets in that they contain rows and columns, with each row describing an entry and each column describing a property. This page lists details on how to open them and on how to interpret them.
+CSV files are exactly like simple spreadsheets: They contain rows and columns, with each row describing an entry and each column describing a property. This page lists details on how to open them and on how to interpret them.
 
 ## Editors
 Broadly speaking, there are three types of editors for CSV files: text editors, spreadsheet editors, and relational databases. **The recommended method is to use [SQLite Browser](https://sqlitebrowser.org/) to open the `.db` file from [the release](https://github.com/FWDekker/fo76-dumps/releases/latest).**
