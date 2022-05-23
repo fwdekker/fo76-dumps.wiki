@@ -5,6 +5,8 @@ Every [release](https://github.com/FWDekker/fo76-dumps/releases) carries two ver
 
 For example, [release v1.2.0-v1.1.4.3](https://github.com/FWDekker/fo76-dumps/releases/tag/v1.2.0-v1.1.4.3) used v1.2.0 of the scripts to generate dumps for v1.1.4.3 of the game.
 
+Some releases include a comment to indicate a release has multiple versions. For example, [release v2.5.2-v0.1.1070.0+v4.1.6.1](https://github.com/FWDekker/fo76-dumps/releases/tag/v2.5.2-v0.1.1070.0%2Bv4.1.6.1) was created after [release v2.5.2-v0.1.1070.0](https://github.com/FWDekker/fo76-dumps/releases/tag/v2.5.2-v0.1.1070.0), differing in the version of xEdit that was used to create the release.
+
 The special [zOverview release](https://github.com/FWDekker/fo76-dumps/releases/tag/zOverview) presents an overview of all dumps of all versions.
 
 ## How it's used
