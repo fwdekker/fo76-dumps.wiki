@@ -37,7 +37,8 @@ Always add parentheses when defining or invoking a procedure, even if it takes n
 
 ## Spacing
 * Write spaces around operators.
-* Do not write a space before `:` or `,`, and write one space after `:` or `,`.
+* Do not write a space before `:` or `,`.
+* Write one space after `:` or `,`.
 
 ## Statements
 * Never place multiple statements on one line.
