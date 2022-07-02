@@ -19,4 +19,4 @@ Because only one of the two versions changes between each release, it is easy to
 ## Overview
 An overview of all releases is present in the description of the [overview release](https://github.com/FWDekker/fo76-dumps/releases/tag/zOverview).
 This overview should always be at the top of the list of releases, which is enforced by attaching it to the latest commit.
-Maintainers can move the tag to the latest commit by running `git tag -fs zOverview -m "zOverview"; git push -f --tags`. (Use `-fa` instead of `-fa` if the tag should not be signed.)
+Maintainers can move the tag to the latest commit by running `git tag -fs zOverview -m "zOverview"; git push -f --tags`. (Use `-fa` instead of `-fs` if the tag should not be signed.)
