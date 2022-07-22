@@ -1,6 +1,14 @@
 This page lists and explains the various dump files that are attached to each release, categorized by type.
 
+## Archives
+> File types: `.7z`
+
+Large dumps are compressed using [7zip](https://www.7-zip.org/) to reduce download time.
+You can recognize these dumps by the `.7z` file extension.
+
 ## Tabular
+> File types: `.csv`, `.db`
+
 Tabular dumps are a simplified sort of dump that contains only the most important information, similar to a spreadsheet.
 These records should be very easy to understand by anyone.
 For more information on how to browse them, check [browsing CSV files](https://github.com/FWDekker/fo76-dumps/wiki/Browsing-CSV-files).
@@ -31,6 +39,8 @@ For more information on databases, check [browsing CSV files](https://github.com
 | `tabular.WEAP.csv` | [`ExportTabularWEAP.pas`](Edit%20scripts/ExportTabularWEAP.pas) | Weapons                                          |
 
 ## Wiki
+> File types: `.wiki`
+
 Wiki dumps are generated for the [Fallout Wiki](https://fallout.fandom.com/) and use [MediaWiki](https://www.mediawiki.org) templates.
 These dumps are useful when editing the wiki.
 Even though the extension is `.wiki`, they are actually just regular text files that you can open with notepad.
@@ -43,6 +53,8 @@ Even though the extension is `.wiki`, they are actually just regular text files 
 | `wiki.TERM.wiki` | [`ExportWikiTERM.pas`](Edit%20scripts/ExportWikiTERM.pas) | Terminals   |
 
 ## Raw
+> File types: any
+
 The following files are taken directly from the game files using the
 [`ba2extract` tool by the F4SE team](https://f4se.silverlock.org/).
 
