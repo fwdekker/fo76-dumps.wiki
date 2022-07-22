@@ -30,7 +30,8 @@ Dumps are created using [xEdit](https://tes5edit.github.io/) and [ba2extract](ht
    ```
 2. Activate the venv:
    ```shell
-   source venv/bin/activate
+   ./venv/Scripts/activate  # Windows
+   source venv/bin/activate  # Linux
    ```
 3. (_Required once_) Install dependencies:
    ```shell
