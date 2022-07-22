@@ -1,5 +1,6 @@
 * [Home](Home)
 * Dumps
+  * [List of dumps](List-of-dumps)
   * [File types](File-types)
   * [Browsing CSV files](Browsing-CSV-files)
   * [Opening DB files](Browsing-CSV-files#relational-database)
