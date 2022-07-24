@@ -1,4 +1,4 @@
-This page details the standard procedure that is used to generate the dumps before they are [released](https://github.com/FWDekker/fo76-dumps/releases).
+This page details the standard procedure that is used to generate the dumps before they are [released](https://github.com/FWDekker/fo76-dumps/releases), including instructions for Linux machines.
 
 ## Summary
 Dumps are created using [xEdit](https://tes5edit.github.io/) and [ba2extract](https://f4se.silverlock.org/). These tools are tied together in a Python script, `export.py`,  which also performs post-processing.
@@ -46,3 +46,43 @@ Dumps are created using [xEdit](https://tes5edit.github.io/) and [ba2extract](ht
    Execution will pause if potential problems are detected.
    xEdit requires manual confirmation at the start and end.
    xEdit dumps typically take several hours.
+
+## Running on Linux
+The dump scripts are fully compatible with Linux using Valve's [Proton](https://en.wikipedia.org/wiki/Proton_(software)).
+After some initial setup, the usage instructions are the exact same as for Windows.
+This additional setup involves configuring xEdit and ba2extract to run using Proton and adjusting the dump scripts' `config.py`.
+
+1. Follow all steps in the Requirements section above.
+2. Install, launch, and log in to [Steam](https://store.steampowered.com/).
+3. In your Steam library, add `FO76Edit64.exe` (or `FO76Edit.exe`) [as a non-Steam game](https://help.steampowered.com/en/faqs/view/4B8B-9697-2338-40EC).
+4. In your Steam library, right-click `FO76Edit64.exe` and select <kbd>Properties</kbd>.
+   In the <kbd>Compatibility</kbd> tab, enable <kbd>Force the use of a specific Steam Play compatibility tool</kbd>, and select <kbd>Proton Experimental</kbd>.
+   Now close the <kbd>Properties</kbd> window.
+5. In your Steam library, select `FO76Edit64.exe`, and click <kbd>Play</kbd>.  
+   One of the following should happen: nothing, or xEdit shows an error (e.g. about the registry), or xEdit launches successfully (unlikely).  
+   Close any error messages and close xEdit if it opened.
+6. In a terminal, navigate to `~/.steam/steam/steamapps/compatdata/`.
+   Find the most-recently created directory using `ls -lrt | tail -n 1`.
+   Verify that this directory was created very recently.
+   For example, if your output is
+   ```
+   drwxr-xr-x 4 username username 4096 Jul 23 15:11 842910
+   ```
+   then the directory `842910` is the most recently created directory, created on July 23 at 15:11.
+7. Configure the dump scripts by editing `config.py` (or `config_default.py`).
+   In the `xedit_compatdata_path` property, replace `INSERT NUMBER HERE` with the name of the recently-created directory you just found.
+8. Repeat steps 3 through 7 for `ba2extract.exe` to set the `ba2extract_compatdata_path` property.
+9. Follow all steps in the Usage section above.
+
+### Troubleshooting
+If the dump scripts fail to launch xEdit, you can try one of the following solutions.
+
+* For some reason, Steam does not always properly install and configure Proton if you only use it for non-Steam games.
+  The solution may be to select any Steam game from your library and configure it to use the same Proton version you configured for xEdit.
+  Launch the Steam game and once it has fully launched, close it again.
+  Make sure you select a Steam game that is known to work with Proton and does not require additional tweaks, as listed on [ProtonDB](https://www.protondb.com/).
+  Valve's own games are typically good choices.
+* For some reason, extracting the xEdit release on a Linux machine may result in a malfunctioning executable.
+  If this happens, you should use a Windows machine to extract the xEdit release, and then copy the files onto your Linux machine.
+  If you do not own Windows, you can ask a friend to help you out, or perform the extraction in a Windows VM.
+* [Ask for help on the discussions page.](https://github.com/FWDekker/fo76-dumps/discussions)
