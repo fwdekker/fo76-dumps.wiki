@@ -1,4 +1,4 @@
-The scripts used to generate the dumps are written in [a special form of Object Pascal](https://tes5edit.github.io/docs/11-Scripting-Functions.html#s_11-7).
+The scripts used to generate the dumps are written in [a special form of Object Pascal](https://tes5edit.github.io/docs/13-Scripting-Functions.html).
 This article details the style guide used for these scripts.
 
 ## Capitalisation
