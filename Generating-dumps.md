@@ -1,7 +1,7 @@
 This page details the standard procedure that is used to generate the dumps before they are [released](https://github.com/FWDekker/fo76-dumps/releases), including instructions for Linux machines.
 
 ## Summary
-Dumps are created using [xEdit](https://tes5edit.github.io/) and [ba2extract](https://f4se.silverlock.org/). These tools are tied together in a Python script, `export.py`,  which also performs post-processing.
+Dumps are created using [xEdit](https://tes5edit.github.io/) and [ba2extract](https://f4se.silverlock.org/). These tools are tied together in a Python script, `fo76dumps.py`,  which also performs post-processing.
 
 * **xEdit** extracts data from the game's `.esm` files, which contain the logic of the game, and requires expensive processing.
   Dump scripts are written in [a special form of Object Pascal](https://tes5edit.github.io/docs/11-Scripting-Functions.html#s_11-7) and are stored in the [`Edit scripts` directory](https://github.com/FWDekker/fo76-dumps/tree/main/Edit%20scripts).
@@ -21,7 +21,7 @@ Dumps are created using [xEdit](https://tes5edit.github.io/) and [ba2extract](ht
 
    * Requires Python 3.9 or newer
    * Requires [`venv`](https://docs.python.org/3/tutorial/venv.html) (e.g. `apt install python3-venv`)
-4. **ba2extract**: Download [Fallout 4 tools](https://f4se.silverlock.org/) (_not_ the runtime) and copy `ba2extract.exe` to the directory where you extracted the dump scripts source code, i.e. the directory of `export.py` and `requirements.txt`.
+4. **ba2extract**: Download [Fallout 4 tools](https://f4se.silverlock.org/) (_not_ the runtime) and copy `ba2extract.exe` to the directory where you extracted the dump scripts source code, i.e. the directory of `fo76dumps.py` and `requirements.txt`.
 
 ## Usage
 1. (_Required once_) Create a [venv](https://docs.python.org/3/tutorial/venv.html):
@@ -41,7 +41,7 @@ Dumps are created using [xEdit](https://tes5edit.github.io/) and [ba2extract](ht
    Check `config_default.py` for more information.
 5. Run the script:
    ```shell
-   python3 -m export
+   python3 -m fo76dumps
    ```
    Execution will pause if potential problems are detected.
    xEdit requires manual confirmation at the start and end.
