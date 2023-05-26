@@ -4,7 +4,7 @@ This page details the standard procedure that is used to generate the dumps befo
 Dumps are created using [xEdit](https://tes5edit.github.io/) and [ba2extract](https://f4se.silverlock.org/). These tools are tied together in a Python script, `export.py`,  which also performs post-processing.
 
 * **xEdit** extracts data from the game's `.esm` files, which contain the logic of the game, and requires expensive processing.
-  Dump scripts are written in [a special form of Object Pascal](https://tes5edit.github.io/docs/11-Scripting-Functions.html#s_11-7) and are stored in the [`Edit scripts` directory](https://github.com/FWDekker/fo76-dumps/tree/master/Edit%20scripts).
+  Dump scripts are written in [a special form of Object Pascal](https://tes5edit.github.io/docs/11-Scripting-Functions.html#s_11-7) and are stored in the [`Edit scripts` directory](https://github.com/FWDekker/fo76-dumps/tree/main/Edit%20scripts).
   The Pascal scripts are bundled together in `ExportAll.pas` and `ExportAll.fo76pas`.
   The latter allows invoking the script from the command line.
   After running xEdit, the Python script renames, combines, and compresses these dumps.
@@ -15,7 +15,7 @@ Dumps are created using [xEdit](https://tes5edit.github.io/) and [ba2extract](ht
 2. **xEdit**: Extract the latest version of [xEdit](https://tes5edit.github.io/) into the _Fallout 76_ installation directory.
    Download the latest version from [NexusMods](https://www.nexusmods.com/fallout76/mods/30) and extract the archive in the _Fallout 76_ installation folder.
    Alternatively, obtain a more recent build (nicknamed "EcksEdit") from the [Fallout 76 datamining Discord server](https://discord.com/invite/fo76datamining).
-3. **Dump scripts**: Download [the latest dump scripts](https://github.com/FWDekker/fo76-dumps/archive/refs/heads/master.zip) and extract it to a directory of your choice.
+3. **Dump scripts**: Download [the latest dump scripts](https://github.com/FWDekker/fo76-dumps/archive/refs/heads/main.zip) and extract it to a directory of your choice.
    Copy the files inside the `Edit scripts` directory over to the `Edit scripts` directory created by xEdit in the _Fallout 76_ installation directory.  
    _Do not move the scripts into a subdirectory of `Edit scripts` because then xEdit will be unable to find some scripts._
 
