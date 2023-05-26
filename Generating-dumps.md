@@ -84,5 +84,5 @@ If the dump scripts fail to launch xEdit, you can try one of the following solut
   Valve's own games are typically good choices.
 * For some reason, extracting the xEdit release on a Linux machine may result in a malfunctioning executable.
   If this happens, you should use a Windows machine to extract the xEdit release, and then copy the files onto your Linux machine.
-  If you do not own Windows, you can ask a friend to help you out, or perform the extraction in a Windows VM.
-* [Ask for help on the discussions page.](https://github.com/FWDekker/fo76-dumps/discussions)
+  If you do not own Windows, you can perform the extraction in a Windows VM, or ask a friend to help you out.
+* If all else fails, you can [ask for help on the discussions page.](https://github.com/FWDekker/fo76-dumps/discussions)
