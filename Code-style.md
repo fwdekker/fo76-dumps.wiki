@@ -19,9 +19,9 @@ See [PEP 8](https://peps.python.org/pep-0008/).
   * Parameter descriptions should be aligned horizontally.
   * Parameter names and their descriptions should be separated by at least two spaces.
 * Comments
-  * Inline comments should be preceded by at least two spaces.
+  * Inline comments should be preceded by exactly two spaces.
   * Inline comments should not be terminated by a period.
-  * Avoid using non-documentation block comments.
+  * Avoid using block comments, except to document function signatures.
 
 ### Global variables
 * Avoid using global variables.
