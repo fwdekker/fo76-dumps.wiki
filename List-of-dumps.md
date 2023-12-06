@@ -1,6 +1,6 @@
 This page lists and explains the various dump files that are attached to each release, categorized by type.
 
-> ℹ️ For an overview of all released dumps, check [the special zOverview release](https://github.com/FWDekker/fo76-dumps/releases/tag/zOverview).
+> ℹ️ For an overview of all released dumps, check [the list of releases](https://github.com/FWDekker/fo76-dumps/releases/tag/zOverview).
 
 ## Archives
 > File types: `.7z`
