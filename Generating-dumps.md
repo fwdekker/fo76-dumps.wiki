@@ -19,9 +19,9 @@ Dumps are created using [xEdit](https://tes5edit.github.io/) and [ba2extract](ht
    Copy the files inside the `Edit scripts` directory over to the `Edit scripts` directory created by xEdit in the _Fallout 76_ installation directory.  
    _Do not move the scripts into a subdirectory of `Edit scripts` because then xEdit will be unable to find some scripts._
 
-   * Requires Python 3.9 or newer
+   * Requires Python 3.11 or newer
    * Requires [`venv`](https://docs.python.org/3/tutorial/venv.html) (e.g. `apt install python3-venv`)
-4. **ba2extract**: Download [Fallout 4 tools](https://f4se.silverlock.org/) (_not_ the runtime) and copy `ba2extract.exe` to the directory where you extracted the dump scripts source code, i.e. the directory of `fo76dumps.py` and `requirements.txt`.
+4. **ba2extract**: Download [Fallout 4 tools](https://f4se.silverlock.org/) (_not_ the runtime) and copy `ba2extract.exe` to the directory where you extracted the dump scripts source code, i.e. the directory of `fo76dumps.py` and `pyproject.toml`.
 
 ## Usage
 1. (_Required once_) Create a [venv](https://docs.python.org/3/tutorial/venv.html):
@@ -35,7 +35,7 @@ Dumps are created using [xEdit](https://tes5edit.github.io/) and [ba2extract](ht
    ```
 3. (_Required once_) Install dependencies:
    ```shell
-   python3 -m pip install -r requirements.txt
+   pip install .
    ```
 4. (_Optional_) Configure the script by editing `config.py`.
    Check `config_default.py` for more information.
@@ -69,6 +69,7 @@ This additional setup involves configuring xEdit and ba2extract to run using Pro
    drwxr-xr-x 4 username username 4096 Jul 23 15:11 842910
    ```
    then the directory `842910` is the most recently created directory, created on July 23 at 15:11.
+   Remember the directory name.
 7. Configure the dump scripts by editing `config.py` (or `config_default.py`).
    In the `xedit_compatdata_path` property, replace `INSERT NUMBER HERE` with the name of the recently-created directory you just found.
 8. Repeat steps 3 through 7 for `ba2extract.exe` to set the `ba2extract_compatdata_path` property.
