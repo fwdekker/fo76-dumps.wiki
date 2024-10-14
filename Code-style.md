@@ -2,7 +2,11 @@ The scripts used to generate the dumps are written in [a special form of Object 
 This article details the style guide used for these scripts.
 
 ## Python
-See [PEP 8](https://peps.python.org/pep-0008/).
+See [PEP 8](https://peps.python.org/pep-0008/) and the [Black Code Style](https://black.readthedocs.io/en/stable/the_black_code_style/index.html).
+
+To correctly format Python code, use [Black](https://black.readthedocs.io/en/stable/).
+To install Black, activate your venv (see [Generating dumps](Generating-dumps)), and run `pip install .[contribute]`.
+After Black has been installed, run `black .` to fix formatting in all Python files.
 
 ## Pascal
 ### Capitalisation
