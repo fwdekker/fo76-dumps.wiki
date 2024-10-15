@@ -9,55 +9,160 @@ To install Black, activate your venv (see [Generating dumps](Generating-dumps)),
 After Black has been installed, run `black .` to fix formatting in all Python files.
 
 ## Pascal
+### Line length
+* Lines _must_ be at most 120 columns long.
+* Files _must_ end with a trailing newline.
+
 ### Capitalisation
-* Units and types should be in Pascal case (e.g. `PascalCase`).
+* Units and types _must_ be written in Pascal case (e.g. `PascalCase`).
   * This includes `Integer`, `String`, and `Boolean`.
-* Functions and procedures should be in dromedary case (e.g. `dromedaryCase`).
-* Variables and parameters should be in dromedary case (e.g. `dromedaryCase`).
-* Keywords (e.g. `result`, `break`, `and`, `true`, `false`) should be in lowercase.
-  * The only exception is `NULL`, which should be in uppercase.
+* Functions/procedures _must_ be written in dromedary case (e.g. `dromedaryCase`).
+* Variables and parameters _must_ be written in dromedary case (e.g. `dromedaryCase`).
+* Keywords (e.g. `result`, `break`, `and`, `true`, `false`) _must_ be written in lowercase.
+  * **Exception:** `NULL` _must_ be written in uppercase.
 
 ### Documentation and comments
-* Documentation
-  * Each function/procedure must have a Javadoc-ish comment block above it.
-  * Parameter descriptions should be aligned horizontally.
-  * Parameter names and their descriptions should be separated by at least two spaces.
-* Comments
-  * Inline comments should be preceded by exactly two spaces.
-  * Inline comments should not be terminated by a period.
-  * Avoid using block comments, except to document function signatures.
+* Documentation blocks (`(** ... *)`)
+  * _must_ be placed above each function/procedure.
+  * _must_ start with a one-sentence description of the function/procedure.
+  * _may_ contain more detailed prose after the first sentence.
+  * _may_ describe parameters in more detail with `@param` tags.
+  * _must_ align parameter descriptions horizontally.
+  * _must_ separate parameter name from parameter description by at least two spaces.
+  * _may_ describe the output in more detail with a `@return` tag.
+  * _must_ use a line containing only an indented `*` to separate (1) first line, (2) prose, and (3) tags.
+  * _must not_ separate tags with any lines.
+  <details>
+  <summary>Examples</summary>
 
-### Global variables
-* Avoid using global variables.
-* Names of global variables should be prefixed with the originating unit's name and an underscore.
+  * **Bad:** (starts with `(*`, is broken by empty line, does not align parameter descriptions)
+    ```pascal
+    (*
+     * Returns the sum of [number] and [anotherNumber].
+
+     * @param number the number to sum
+     * @param anotherNumber the other number to sum
+     * @return the sum of [number] and [anotherNumber]
+     *)
+    function sum(number: Integer; anotherNumber: Integer): Integer;
+    ```
+  * **Bad:** (does not separate first line from prose, and adds line between tags)
+    ```pascal
+    (**
+     * Returns the sum of [number] and [anotherNumber].
+     * The inputs are integers, and so is the output.
+     *
+     * @param number         the number to sum
+     * @param anotherNumber  the other number to sum
+     *
+     * @return the sum of [number] and [anotherNumber]
+     *)
+    function sum(number: Integer; anotherNumber: Integer): Integer;
+    ```
+  * **Good:** (though excessively verbose)
+    ```pascal
+    (**
+     * Returns the sum of [number] and [anotherNumber].
+     *
+     * @param number         the number to sum
+     * @param anotherNumber  the other number to sum
+     * @return the sum of [number] and [anotherNumber]
+     *)
+    function sum(number: Integer; anotherNumber: Integer): Integer;
+    ```
+  </details>
+* Comments
+  * Super-block comments (`(*** ... **)`) _may_ be used to separate large groups of functions/procedures.
+  * Block comments (`(* ... *)`) _should_ be avoided, except to document function/procedure signatures.
+  * Inline comments _must_ be preceded by exactly two spaces.
+  * Inline comments _must not_ be terminated by a period.
+    * **Exception:** Inline comments spanning multiple lines _may_ be terminated by a period if it contains multiple proper sentences.
 
 ### Indentation
-* Indent using 4 spaces.
-* Use a continuation indent of 4 spaces.
-* When breaking up a line at an operator, place the operator on the first line.
+* Lines _must_ be indented in increments of 4 spaces.
+* Lines _must_ use a continuation indent of 4 spaces, except when no ambiguity exists.
+  <details>
+  <summary>Examples</summary>
 
-### Line length
-* Lines should be limited to 120 columns.
-* Always end the file with a trailing newline.
+  * **Bad:**
+    ```pascal
+    foo(
+    bar
+    );
+    ```
+  * **Bad:**
+    ```pascal
+    foo(
+        bar,
+        baz +
+        qux
+    );
+    ```
+  * **Good:**
+    ```pascal
+    foo(
+        bar
+    );
+    ```
+  * **Good:**
+    ```pascal
+    foo(
+        bar,
+        baz +
+            qux
+    );
+    ```
+  * **Good:** (no ambiguity)
+    ```pascal
+    foo(
+        baz +
+        qux
+    );
+    ```
+  </details>
+* When a statement is split at an operator, the operator _must_ be placed at the end of the first line.
+  <details>
+  <summary>Examples</summary>
 
-### Parentheses
-Always add parentheses when defining or invoking a procedure, even if it takes no arguments.
+  * **Bad:**
+    ```pascal
+    result :=
+       foo()
+       + bar();
+    ```
+  * **Good:**
+    ```pascal
+    result :=
+       foo() +
+       bar();
+    ```
+  </details>
 
 ### Spacing
-* Write spaces around operators.
-* Do not write a space before `:` or `,`.
-* Write one space after `:` or `,`.
+* Operators _must_ be surrounded by whitespace on both ends.
+* Symbols `:` and `,` _must not_ be preceded by whitespace.
+* Symbols `:` and `,` _must_ be followed by whitespace.
 
 ### Statements
-* Never place multiple statements on one line.
-* Declare a function or procedure's first variable on the same line as the `var`.
-* Do not place unnecessary parentheses around conditions.
-    * **Bad:** `if (foo = 'bar') then begin quz(); end`
-    * **Good:** `if foo = 'bar' then begin quz(); end`
-* Always use compound statements for `if`, `for`, `while`, `repeats`, `case`, and `try`.
+* Lines _must not_ contain multiple statements.
+* The first variable of a function/procedure _must_ be placed on the same line as the `var` keyword.
+* Conditions _must not_ be surrounded by unnecessary parentheses.
+    * **Bad:** `if (foo = 'bar') then begin baz(); end`
+    * **Good:** `if foo = 'bar' then begin baz(); end`
+* `if`, `for`, `while`, `repeats`, `case`, and `try` _must_ always use compound blocks (`begin ... end`).
     * **Bad:** `if condition then foo();`
-    * **Good:** `if condition then begin foo(); end`
-* You _may_ write an `if` block as a one-liner.
-* Use a semicolon for the last statement in a compound statement.
-* Place the `begin` keyword on the same line as the condition.
-* Place the `else` on the same line as the preceding `if`'s `end`.
+    * **Good:** `if condition then begin foo(); end;`
+* The last statement in a compound statement _must_ be followed by a semicolon.
+* The `begin` keyword _must_ be placed on the same line as the condition.
+* The `begin` keyword _must not_ be followed directly by a semicolon.
+* The `else` keyword _must_ be placed on the same line as the preceding `if`'s `end`.
+* An `if-then-else` chain _must_ be terminated by a semicolon.
+* `if` blocks _may_ be written as a one-liner when its contents are short and simple and there is no `else` block.
+  A one-line `if` block _must_ still use a compound block.
+
+### Parentheses
+Procedure definitions and invocations _must_ use parentheses, even if there are no arguments.
+
+### Global variables
+* Global variables _should_ be avoided whenever possible.
+* Global variables _must_ be prefixed with the originating unit's name and an underscore.
