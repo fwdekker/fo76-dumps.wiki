@@ -10,10 +10,10 @@ After Black has been installed, run `black .` to fix formatting in all Python fi
 
 ## Pascal
 ### Capitalisation
-* Units and types should be in Pascal case.
+* Units and types should be in Pascal case (e.g. `PascalCase`).
   * This includes `Integer`, `String`, and `Boolean`.
-* Functions and procedures should be in dromedary case.
-* Variables and parameters should be in dromedary case.
+* Functions and procedures should be in dromedary case (e.g. `dromedaryCase`).
+* Variables and parameters should be in dromedary case (e.g. `dromedaryCase`).
 * Keywords (e.g. `result`, `break`, `and`, `true`, `false`) should be in lowercase.
   * The only exception is `NULL`, which should be in uppercase.
 
@@ -34,7 +34,7 @@ After Black has been installed, run `black .` to fix formatting in all Python fi
 ### Indentation
 * Indent using 4 spaces.
 * Use a continuation indent of 4 spaces.
-* When breaking up a line at an operator, place the operator on the second line.
+* When breaking up a line at an operator, place the operator on the first line.
 
 ### Line length
 * Lines should be limited to 120 columns.
@@ -52,7 +52,12 @@ Always add parentheses when defining or invoking a procedure, even if it takes n
 * Never place multiple statements on one line.
 * Declare a function or procedure's first variable on the same line as the `var`.
 * Do not place unnecessary parentheses around conditions.
+    * **Bad:** `if (foo = 'bar') then begin quz(); end`
+    * **Good:** `if foo = 'bar' then begin quz(); end`
 * Always use compound statements for `if`, `for`, `while`, `repeats`, `case`, and `try`.
+    * **Bad:** `if condition then foo();`
+    * **Good:** `if condition then begin foo(); end`
+* You _may_ write an `if` block as a one-liner.
 * Use a semicolon for the last statement in a compound statement.
 * Place the `begin` keyword on the same line as the condition.
 * Place the `else` on the same line as the preceding `if`'s `end`.
