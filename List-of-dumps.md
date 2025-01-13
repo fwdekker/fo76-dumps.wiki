@@ -33,6 +33,7 @@ For more information on databases, check [browsing CSV files](https://github.com
 | `tabular.FLOR.csv` | [`ExportTabularFLOR.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularFLOR.pas) | Harvestable plants                               |
 | `tabular.GLOB.csv` | [`ExportTabularGLOB.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularGLOB.pas) | Global variables                                 |
 | `tabular.GMST.csv` | [`ExportTabularGMST.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularGMST.pas) | Game settings                                    |
+| `tabular.LSCR.csv` | [`ExportTabularLSCR.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularLSCR.pas) | Loading screens                                  |
 | `tabular.LVLI.csv` | [`ExportTabularLVLI.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularLVLI.pas) | Leveled lists                                    |
 | `tabular.MISC.csv` | [`ExportTabularMISC.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularMISC.pas) | Inventory item weights, values, and scrap yields |
 | `tabular.NPC_.csv` | [`ExportTabularNPC_.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularNPC_.pas) | NPC factions, keywords, stats, etc.              |
