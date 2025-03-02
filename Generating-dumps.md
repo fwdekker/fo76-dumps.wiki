@@ -73,7 +73,8 @@ This additional setup involves configuring xEdit and ba2extract to run using Pro
 7. Configure the dump scripts by editing `config.py` (or `config_default.py`).
    In the `xedit_compatdata_path` property, replace `INSERT NUMBER HERE` with the name of the recently-created directory you just found.
 8. Repeat steps 3 through 7 for `ba2extract.exe` to set the `ba2extract_compatdata_path` property.
-9. Follow all steps in the Usage section above.
+9. In `config.py` (or `config_default.py`), set the `windows` property to `False`.
+10. Follow all steps in the Usage section above.
 
 ### Troubleshooting
 If the dump scripts fail to launch xEdit, you can try one of the following solutions.
