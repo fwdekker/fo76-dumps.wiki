@@ -13,13 +13,13 @@ You can recognize these dumps by the `.7z` file extension.
 
 Tabular dumps are a simplified sort of dump that contains only the most important information, similar to a spreadsheet.
 These records should be very easy to understand by anyone.
-For more information on how to browse them, check [browsing CSV files](https://github.com/FWDekker/fo76-dumps/wiki/Browsing-CSV-files).
+For more information on how to browse them, check [browsing CSV files](Browsing-CSV-files).
 
 Some dumps also have associated `_LOC` dumps, which contain information on the in-game locations of the records of that type.
 To manually interpret location data, take a look at my [maps with grids](https://fallout.fandom.com/wiki/User_blog:FDekker/Maps_with_grids) resources.
 
 With each release, all tabular dumps are also loaded into a single database, allowing efficient searching.
-For more information on databases, check [browsing CSV files](https://github.com/FWDekker/fo76-dumps/wiki/Browsing-CSV-files#relational-database).
+For more information on databases, check [browsing CSV files](Browsing-CSV-files#relational-database).
 
 | Filename           | Dump script                                                                                                      | Description                                      |
 |--------------------|------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
