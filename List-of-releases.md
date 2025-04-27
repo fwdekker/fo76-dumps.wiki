@@ -1,6 +1,6 @@
 **Last updated:** 2025-04-22
 
-**[Learn more about the versioning scheme](https://github.com/FWDekker/fo76-dumps/wiki/Versioning-scheme)**
+**[Learn more about the versioning scheme](Versioning-scheme)**
 
 <table>
     <tr>
@@ -935,5 +935,7 @@
 </table>
 
 ¹ A new dump script version was released after a release was created for this game version. However, no significant changes occurred in the dump script, so there's no separate release for the new dump script.
+
 ² A new dump script version was released before a release was created for this game version. However, no significant changes occurred in the dump script, so there's no separate release for the old dump script.
+
 ³ For some reason, xEdit failed to run for this specific version.
