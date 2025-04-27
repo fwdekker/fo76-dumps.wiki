@@ -1,4 +1,5 @@
 * [Home](Home)
+* [List of releases](List-of-releases)
 * Dumps
   * [List of dumps](List-of-dumps)
   * [Browsing CSV files](Browsing-CSV-files)
