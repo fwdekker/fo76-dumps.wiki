@@ -1,7 +1,7 @@
 CSV files are exactly like simple spreadsheets: They contain rows and columns, with each row describing an entry and each column describing a property. This page lists details on how to open them and on how to interpret them.
 
 ## Editors
-Broadly speaking, there are three types of editors for CSV files: text editors, spreadsheet editors, and relational databases. **The recommended method is to use [SQLite Browser](https://sqlitebrowser.org/) to open the `.db` file from [the release](https://github.com/FWDekker/fo76-dumps/releases/latest).**
+Broadly speaking, there are three types of editors for CSV files: text editors, spreadsheet editors, and relational databases. **The recommended method is to use [SQLite Browser](https://sqlitebrowser.org/) to open the `.db` file from [the release](https://github.com/fwdekker/fo76-dumps/releases/latest).**
 
 ### Text editor
 By far the simplest way is to use a text editor such as Microsoft Notepad, [Notepad++](https://notepad-plus-plus.org/), or [Sublime Text](https://www.sublimetext.com/). The last of these three is known for being able to handle large files very well. Programs such as [Microsoft Word](https://products.office.com/word) and [OpenOffice Writer](https://openoffice.org/) work as well, but will be very slow when working with larger files.
@@ -21,7 +21,7 @@ A major drawback of this approach is that rows containing large amounts of data 
 ### Relational database
 A third option is to use a relational database such as [MySQL](https://www.mysql.com/), [PostgreSQL](https://postgresql.org/), or [SQLite](https://sqlite.org/). Relational databases have the advantage that they are very quick at searching through large files, and allow you to perform advanced queries if you know [how to write them](https://www.w3schools.com/sql/).
 
-By far the easiest option is to use the [SQLite Browser](https://sqlitebrowser.org/), a user interface for relational databases which does not require any knowledge of databases or SQL. [This repository's releases](https://github.com/FWDekker/fo76-dumps/releases/) always have a `.db` file attached to them which can be opened by SQLite. Check the [SQLite Browser wiki](https://github.com/sqlitebrowser/sqlitebrowser/wiki) for more information on how to use SQLite Browser.
+By far the easiest option is to use the [SQLite Browser](https://sqlitebrowser.org/), a user interface for relational databases which does not require any knowledge of databases or SQL. [This repository's releases](https://github.com/fwdekker/fo76-dumps/releases/) always have a `.db` file attached to them which can be opened by SQLite. Check the [SQLite Browser wiki](https://github.com/sqlitebrowser/sqlitebrowser/wiki) for more information on how to use SQLite Browser.
 
 The `.db` files in the releases already have all CSV files imported into them. If you want, you can import more CSV files into the database. As with opening a CSV with a spreadsheet editor, there are several options when importing the file. Again, this repository uses commas (`,`) to separate values and quotation marks (`"`) as text delimiters. This time around, it is important that you indicate that the first row contains headers, as the column names will be treated as if they were regular values otherwise.
 
