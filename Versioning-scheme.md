@@ -1,11 +1,11 @@
 ## How to read
-Every [release](https://github.com/FWDekker/fo76-dumps/releases) carries two version numbers:
+Every [release](https://github.com/fwdekker/fo76-dumps/releases) carries two version numbers:
 1. the version of the scripts that generated the dumps, and
 2. the version of _Fallout 76_ that the dumps were generated for.
 
-For example, [release v1.2.0-v1.1.4.3](https://github.com/FWDekker/fo76-dumps/releases/tag/v1.2.0-v1.1.4.3) used v1.2.0 of the scripts to generate dumps for v1.1.4.3 of the game.
+For example, [release v1.2.0-v1.1.4.3](https://github.com/fwdekker/fo76-dumps/releases/tag/v1.2.0-v1.1.4.3) used v1.2.0 of the scripts to generate dumps for v1.1.4.3 of the game.
 
-Some releases include a comment to indicate a release has multiple versions. For example, [release v2.5.2-v0.1.1070.0+v4.1.6.1](https://github.com/FWDekker/fo76-dumps/releases/tag/v2.5.2-v0.1.1070.0%2Bv4.1.6.1) was created after [release v2.5.2-v0.1.1070.0](https://github.com/FWDekker/fo76-dumps/releases/tag/v2.5.2-v0.1.1070.0), differing in the version of xEdit that was used to create the release.
+Some releases include a comment to indicate a release has multiple versions. For example, [release v2.5.2-v0.1.1070.0+v4.1.6.1](https://github.com/fwdekker/fo76-dumps/releases/tag/v2.5.2-v0.1.1070.0%2Bv4.1.6.1) was created after [release v2.5.2-v0.1.1070.0](https://github.com/fwdekker/fo76-dumps/releases/tag/v2.5.2-v0.1.1070.0), differing in the version of xEdit that was used to create the release.
 
 To see a list of all dumps of all versions, check the [list of releases](List-of-releases).
 
