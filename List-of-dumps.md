@@ -23,24 +23,24 @@ For more information on databases, check [browsing CSV files](Browsing-CSV-files
 
 | Filename           | Dump script                                                                                                      | Description                                      |
 |--------------------|------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
-| `tabular.IDs.csv`  | [`ExportTabularIDs.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularIDs.pas)   | Form IDs, editor IDs, names, and keywords        |
-| `tabular.ALCH.csv` | [`ExportTabularALCH.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularALCH.pas) | Ingestibles                                      |
-| `tabular.ARMO.csv` | [`ExportTabularARMO.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularARMO.pas) | Armor and clothing                               |
-| `tabular.CLAS.csv` | [`ExportTabularCLAS.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularCLAS.pas) | Class properties                                 |
-| `tabular.COBJ.csv` | [`ExportTabularCOBJ.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularCOBJ.pas) | Craftable object recipes and components          |
-| `tabular.ENTM.csv` | [`ExportTabularENTM.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularENTM.pas) | Atomic Shop unlockables                          |
-| `tabular.FACT.csv` | [`ExportTabularFACT.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularFACT.pas) | Factions and vendors                             |
-| `tabular.FLOR.csv` | [`ExportTabularFLOR.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularFLOR.pas) | Harvestable plants                               |
-| `tabular.GLOB.csv` | [`ExportTabularGLOB.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularGLOB.pas) | Global variables                                 |
-| `tabular.GMST.csv` | [`ExportTabularGMST.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularGMST.pas) | Game settings                                    |
-| `tabular.LSCR.csv` | [`ExportTabularLSCR.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularLSCR.pas) | Loading screens                                  |
-| `tabular.LVLI.csv` | [`ExportTabularLVLI.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularLVLI.pas) | Leveled lists                                    |
-| `tabular.MISC.csv` | [`ExportTabularMISC.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularMISC.pas) | Inventory item weights, values, and scrap yields |
-| `tabular.NPC_.csv` | [`ExportTabularNPC_.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularNPC_.pas) | NPC factions, keywords, stats, etc.              |
-| `tabular.OMOD.csv` | [`ExportTabularOMOD.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularOMOD.pas) | Armor and weapon mods                            |
-| `tabular.OTFT.csv` | [`ExportTabularOTFT.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularOTFT.pas) | Outfits                                          |
-| `tabular.RACE.csv` | [`ExportTabularRACE.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularRACE.pas) | Race keywords and properties                     |
-| `tabular.WEAP.csv` | [`ExportTabularWEAP.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularWEAP.pas) | Weapons                                          |
+| `tabular.IDs.csv`  | [`ExportTabularIDs.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularIDs.pas)   | Form IDs, editor IDs, names, and keywords        |
+| `tabular.ALCH.csv` | [`ExportTabularALCH.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularALCH.pas) | Ingestibles                                      |
+| `tabular.ARMO.csv` | [`ExportTabularARMO.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularARMO.pas) | Armor and clothing                               |
+| `tabular.CLAS.csv` | [`ExportTabularCLAS.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularCLAS.pas) | Class properties                                 |
+| `tabular.COBJ.csv` | [`ExportTabularCOBJ.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularCOBJ.pas) | Craftable object recipes and components          |
+| `tabular.ENTM.csv` | [`ExportTabularENTM.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularENTM.pas) | Atomic Shop unlockables                          |
+| `tabular.FACT.csv` | [`ExportTabularFACT.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularFACT.pas) | Factions and vendors                             |
+| `tabular.FLOR.csv` | [`ExportTabularFLOR.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularFLOR.pas) | Harvestable plants                               |
+| `tabular.GLOB.csv` | [`ExportTabularGLOB.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularGLOB.pas) | Global variables                                 |
+| `tabular.GMST.csv` | [`ExportTabularGMST.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularGMST.pas) | Game settings                                    |
+| `tabular.LSCR.csv` | [`ExportTabularLSCR.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularLSCR.pas) | Loading screens                                  |
+| `tabular.LVLI.csv` | [`ExportTabularLVLI.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularLVLI.pas) | Leveled lists                                    |
+| `tabular.MISC.csv` | [`ExportTabularMISC.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularMISC.pas) | Inventory item weights, values, and scrap yields |
+| `tabular.NPC_.csv` | [`ExportTabularNPC_.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularNPC_.pas) | NPC factions, keywords, stats, etc.              |
+| `tabular.OMOD.csv` | [`ExportTabularOMOD.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularOMOD.pas) | Armor and weapon mods                            |
+| `tabular.OTFT.csv` | [`ExportTabularOTFT.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularOTFT.pas) | Outfits                                          |
+| `tabular.RACE.csv` | [`ExportTabularRACE.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularRACE.pas) | Race keywords and properties                     |
+| `tabular.WEAP.csv` | [`ExportTabularWEAP.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportTabularWEAP.pas) | Weapons                                          |
 
 ## Wiki
 > File types: `.wiki`
@@ -51,10 +51,10 @@ Even though the extension is `.wiki`, they are actually just regular text files 
 
 | Filename         | Dump script                                                                                                | Description |
 |------------------|------------------------------------------------------------------------------------------------------------|-------------|
-| `wiki.BOOK.wiki` | [`ExportWikiBOOK.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportWikiBOOK.pas) | Notes       |
-| `wiki.DIAL.wiki` | [`ExportWikiDIAL.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportWikiDIAL.pas) | Dialogue    |
-| `wiki.NOTE.wiki` | [`ExportWikiNOTE.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportWikiNOTE.pas) | Holodisks   |
-| `wiki.TERM.wiki` | [`ExportWikiTERM.pas`](https://github.com/FWDekker/fo76-dumps/blob/main/Edit%20scripts/ExportWikiTERM.pas) | Terminals   |
+| `wiki.BOOK.wiki` | [`ExportWikiBOOK.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportWikiBOOK.pas) | Notes       |
+| `wiki.DIAL.wiki` | [`ExportWikiDIAL.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportWikiDIAL.pas) | Dialogue    |
+| `wiki.NOTE.wiki` | [`ExportWikiNOTE.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportWikiNOTE.pas) | Holodisks   |
+| `wiki.TERM.wiki` | [`ExportWikiTERM.pas`](https://github.com/fwdekker/fo76-dumps/blob/main/Edit%20scripts/ExportWikiTERM.pas) | Terminals   |
 
 ## Raw
 > File types: any
@@ -65,4 +65,4 @@ The following files are taken directly from the game files using the
 | Filename              | Source archive               | Archive path            | Description                                                      |
 |-----------------------|------------------------------|-------------------------|------------------------------------------------------------------|
 | `raw.credits.txt`     | `SeventySix - Interface.ba2` | `interface/credits.txt` | Credits                                                          |
-| `raw.curvetables.zip` | `SeventySix - Startup.ba2`   | `misc/curvetables/json` | [Curve tables](https://github.com/FWDekker/fallout-curve-tables) |
+| `raw.curvetables.zip` | `SeventySix - Startup.ba2`   | `misc/curvetables/json` | [Curve tables](https://github.com/fwdekker/fallout-curve-tables) |
