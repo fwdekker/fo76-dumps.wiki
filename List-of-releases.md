@@ -4,15 +4,18 @@
 
 <table>
     <tr>
-        <th>Dumps</th>
+        <th rowspan="2">Dump version</th>
+        <th colspan="2">FO76 version</th>
+    </tr>
+    <tr>
         <th>Public</th>
         <th>PTS</th>
     </tr>
     <!-- Latest -->
     <tr>
         <td><i>Latest</i></td>
-        <td><b><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.3.0-v1.7.23.7">v1.7.23.7</a></b></td>
-        <td><b><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.3.0-v0.2.1974.0">v0.2.1974.0</a></b></td>
+        <td><i><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.3.0-v1.7.23.7">v1.7.23.7</a></i></td>
+        <td><i><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.3.0-v0.2.1974.0">v0.2.1974.0</a></i></td>
     </tr>
     <!-- v4.3.0 -->
     <tr>
