@@ -5,8 +5,7 @@ This article details the style guide used for these scripts.
 See [PEP 8](https://peps.python.org/pep-0008/) and the [Black Code Style](https://black.readthedocs.io/en/stable/the_black_code_style/index.html).
 
 To correctly format Python code, use [Black](https://black.readthedocs.io/en/stable/).
-To install Black, activate your venv (see [Generating dumps](Generating-dumps)), and run `pip install .[contribute]`.
-After Black has been installed, run `black .` to fix formatting in all Python files.
+To install Black, ensure you have uv installed (see [Generating dumps](Generating-dumps)) and run `uv run black .` to fix formatting in all Python files.
 
 ## Pascal
 ### Line length
