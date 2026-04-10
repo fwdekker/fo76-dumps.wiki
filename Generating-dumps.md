@@ -19,33 +19,18 @@ Dumps are created using [xEdit](https://tes5edit.github.io/) and [ba2extract](ht
    Copy the files inside the `Edit scripts` directory over to the `Edit scripts` directory created by xEdit in the _Fallout 76_ installation directory.  
    _Do not move the scripts into a subdirectory of `Edit scripts` because then xEdit will be unable to find some scripts._
 
-   * Requires Python 3.11 or newer
-   * Requires [`venv`](https://docs.python.org/3/tutorial/venv.html) (e.g. `apt install python3-venv`)
+   * Requires [Python](https://www.python.org/) 3.14.0 or newer
+   * Requires [uv](https://docs.astral.sh/uv/) 0.11.0 or newer. First [install pipx](https://pipx.pypa.io/stable/how-to/install-pipx/) and then run `pipx install uv`.
 4. **ba2extract**: Download [Fallout 4 tools](https://f4se.silverlock.org/) (_not_ the runtime) and copy `ba2extract.exe` to the directory where you extracted the dump scripts source code, i.e. the directory of `fo76dumps.py` and `pyproject.toml`.
 
 ## Usage
-1. (_Required once_) Create a [venv](https://docs.python.org/3/tutorial/venv.html):
-   ```shell
-   python3 -m venv venv/
-   ```
-2. Activate the venv:
-   ```shell
-   .\venv\Scripts\activate  # Windows
-   source venv/bin/activate  # Linux
-   ```
-3. (_Required once_) Install dependencies:
-   ```shell
-   pip install .
-   ```
-4. (_Optional_) Configure the script by editing `config.py`.
-   Check `config_default.py` for more information.
-5. Run the script:
-   ```shell
-   python3 -m fo76dumps
-   ```
-   Execution will pause if potential problems are detected.
-   xEdit requires manual confirmation at the start and end.
-   xEdit dumps typically take several hours.
+In a console, run
+```shell
+uv run fo76dumps.py
+```
+Execution will pause if potential problems are detected.
+xEdit requires manual confirmation at the start and end.
+xEdit dumps typically take several hours.
 
 ## Running on Linux
 The dump scripts are fully compatible with Linux using Valve's [Proton](https://en.wikipedia.org/wiki/Proton_(software)).
