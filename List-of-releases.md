@@ -20,12 +20,12 @@
     <!-- v4.4.0 -->
     <tr>
         <td rowspan="2">v4.5.0</td>
-        <td></td>
-        <td><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.5.0-v1.7.25.15">v1.7.25.15</a></td>
-    </tr>
-    <tr>
         <td><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.5.0-v0.1.2354.0">v0.1.2354.0</a></td>
         <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.5.0-v1.7.25.15">v1.7.25.15</a></td>
     </tr>
     <tr>
         <td rowspan="11">v4.4.0</td>
