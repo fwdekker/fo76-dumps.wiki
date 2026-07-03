@@ -15,11 +15,15 @@
     <tr>
         <td><i>Latest</i></td>
         <td><i><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.5.0-v1.7.25.15">v1.7.25.15</a></i></td>
-        <td><i><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.5.0-v0.1.2367.0">v0.1.2367.0</a></i></td>
+        <td><i><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.5.0-v0.1.2371.2">v0.1.2371.2</a></i></td>
     </tr>
     <!-- v4.4.0 -->
     <tr>
-        <td rowspan="3">v4.5.0</td>
+        <td rowspan="4">v4.5.0</td>
+        <td></td>
+        <td><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.5.0-v0.1.2371.2">v0.1.2371.2</a></td>
+    </tr>
+    <tr>
         <td></td>
         <td><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.5.0-v0.1.2367.0">v0.1.2367.0</a></td>
     </tr>
