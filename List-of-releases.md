@@ -1,4 +1,4 @@
-**Last updated:** 2026-07-03
+**Last updated:** 2026-07-12
 
 **[Learn more about the versioning scheme](Versioning-scheme)**
 
@@ -15,11 +15,15 @@
     <tr>
         <td><i>Latest</i></td>
         <td><i><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.5.0-v1.7.25.15">v1.7.25.15</a></i></td>
-        <td><i><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.5.0-v0.1.2371.2">v0.1.2371.2</a></i></td>
+        <td><i><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.5.0-v0.1.2379.0">v0.1.2379.0</a></i></td>
     </tr>
     <!-- v4.4.0 -->
     <tr>
-        <td rowspan="4">v4.5.0</td>
+        <td rowspan="5">v4.5.0</td>
+        <td></td>
+        <td><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.5.0-v0.1.2379.0">v0.1.2379.0</a></td>
+    </tr>
+    <tr>
         <td></td>
         <td><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.5.0-v0.1.2371.2">v0.1.2371.2</a></td>
     </tr>
