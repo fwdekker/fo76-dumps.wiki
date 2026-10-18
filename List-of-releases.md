@@ -19,7 +19,7 @@
     </tr>
     <!-- v4.6.0 -->
     <tr>
-        <td rowspan="6">v4.6.0</td>
+        <td rowspan="7">v4.6.0</td>
         <td></td>
         <td><a href="https://github.com/fwdekker/fo76-dumps/releases/tag/v4.6.0-v0.2.2172.0">v0.2.2172.0</a></td>
     </tr>
